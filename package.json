@@ -1,0 +1,30 @@
+{
+  "name": "configkit",
+  "version": "1.6.0",
+  "description": "Layered configuration loader: defaults, JSON file and environment overrides with dot-path access",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib/"
+  ],
+  "keywords": [
+    "config",
+    "configuration",
+    "env",
+    "environment",
+    "settings",
+    "json",
+    "merge"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dav-tester/configkit.git"
+  },
+  "author": "dav-tester"
+}
